@@ -1,0 +1,48 @@
+body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f8f8f8;
+        }
+        header {
+            background: #222;
+            color: #fff;
+            padding: 10px 0;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        #branding h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        .highlight {
+            color: #ffd700;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 24px;
+        }
+        nav ul li {
+            display: inline;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: background 0.2s;
+        }
+        nav ul li a:hover,
+        nav ul li.current a {
+            background: #ffd700;
+            color: #222;
+        }

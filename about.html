@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RTR Group of companies</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #674cff;
+        }
+        header {
+            background: #222;
+            color: #fff;
+            padding: 10px 0;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content:center;
+        }
+        #branding h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        .highlight {
+            color:yellow;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 24px;
+        }
+        nav ul li {
+            display: inline;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: background 0.2s;
+        }
+        nav ul li a:hover,
+        nav ul li.current a {
+            background: #eb9aff;
+            color: #222;
+        }
+        .Contact-us
+        {
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 50vh;
+            
+        }
+        .Contact-us
+        {
+            background-color: ghostwhite;
+        }
+        footer {
+            background: #66458a;
+            color: #ddd6ff;
+            padding: 20px 0;
+            margin-top: 30px;
+            border-radius: 20px 20px 0 0;
+            text-align: center;
+        }
+        .support,
+         .contact-us,
+         .owner {
+            margin-bottom: 8px;
+        }
+       
+    </style>
+    
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                <img src="./Untitled design.jpg" alt="rtr logo" style="width: 200px; height: 125px; border-radius: 25px;">
+                <h1><span class="highlight">RTR</span> Group of Companies</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="compain.html">Home</a></li>
+                    <li class="current"><a href="about.html">About-us</a></li>
+                    <li><a href="comp.html">Companies</a></li>
+                    <li><a href="contact.html">Contact-us</a></li>
+                    <li><a href="login.html">LOGIN</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        
+        <main class="Contact-us" style="display: grid; grid-template-columns: 1fr 1.2fr 1fr; gap: 0; align-items: center; justify-items: center; background-color: rgb(131, 162, 255);">
+            <div><img src="./2imgab.jpg" alt="contact us" style="max-width: 100%; border-radius: 20px 0 0 20px;"></div>
+            <div style="display: flex; flex-direction: column; gap: 15px; justify-content: center; align-items: center; background-color:rgb(252, 169, 169); border-radius: 20px; width: 400px;">
+                <h1 style="color: rgb(249, 249, 249); text-align: center;">CONTACT-US</h1>
+                <form style="display: flex; flex-direction: column; align-items: center; gap: 12px; width: 100%;">
+                    <label for="fname" style="color: yellow;">First Name</label>
+                    <input
+                        type="text"
+                        id="fname"
+                        name="fname"
+                        placeholder="enter your first name"
+                        required style="width: 80%; border-radius: 10px; padding: 8px; border: none;">
+                
+                    <label for="lname" style="color: yellow;">Last Name</label>
+                    <input
+                        type="text"
+                        id="lname"
+                        name="lname"
+                        placeholder="enter your last name"
+                        required style="width: 80%; border-radius: 10px; padding: 8px; border: none;">
+                
+                    <label for="phone" style="color: yellow;">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="enter your phone number"
+                        required style="width: 80%; border-radius: 10px; padding: 8px; border: none;">
+                
+                    <label for="email" style="color: yellow;">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="enter your email"
+                        required style="width: 80%; border-radius: 10px; padding: 8px; border: none;">
+                
+                    <label for="message" style="color: yellow;">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="enter your message"
+                        required style="width: 80%; border-radius: 10px; padding: 8px; border: none;"></textarea>
+                
+                    <button type="submit" style="padding: 10px 20px; font-size: medium; border-radius: 10px; background-color: greenyellow; border: none; cursor: pointer;">Submit</button>
+                </form>
+            </div>
+            <div><img src="./1imgab.jpg" alt="contact us" style="max-width: 100%; border-radius: 0 20px 20px 0;"></div>
+        </main>
+
+        <header>
+
+        </header>
+        <h1 style="margin-bottom: 12px; font-size: 1.5rem; font-weight: bold; text-align: center; color:rgb(0, 0, 0);"><INS>CONTACT-US</INS></h1>
+    <footer id="contact" >
+        <div class=".owner" style="margin-bottom: 12px; font-size: 1.2rem; font-weight: bold;">
+           <p> <h1>Ownership:</h1> RTR Group of Companies (Ravi,Theopin,Rahul)</p>
+        </div>
+        <div class="support">
+            Support: <a href="mailto:rtrgroup@gmail.in">rtrgroup@gmail.in</a>
+        </div>
+        <div class="contact-us">
+            Contact us:<a href="tel+917708180940">+91 7708180940</a>
+        </div>
+        <div>
+           <small> &copy; 2025 RTR Group of Companies. All rights reserved.</small>
+        </div>
+    </footer>
+        </body>
+        </html>
